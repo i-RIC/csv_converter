@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SolverDefinition 
+	xmlns="www.iric.net/SolverDefinition/1.0"
+	name="csv_converter" 
+	caption="CSV Converter" 
+	version="1.0"
+	copyright="iRIC Organization"
+	release="2026.2.25"
+	homepage="http://i-ric.org"
+	executable="csv_converter.py"
+	iterationtype="time"
+	gridtype="no_grid"
+>
+	<CalculationCondition>
+		<Tab name="input" caption="Input">
+			<Content>
+				<Items>
+					<Item name="foldername" caption="Folder to import CSV files">
+						<Definition valueType="foldername" />
+					</Item>
+				</Items>
+			</Content>
+		</Tab>
+	</CalculationCondition>
+</SolverDefinition>
